@@ -1,0 +1,7 @@
+# Pacebrief
+
+> Pacing plans for endurance races, in the browser. Load a course (GPX), set your numbers and the race-day weather, and get a plan for every stretch: the power on the bike, the pace on the run, and the finish time that gives. No account; course files are read in the browser and never uploaded. Plans are model estimates, not promises.
+
+- [pacebrief//bike](https://pacebrief.com/bike/): pacing plans for bike races and long rides: power per section, riding positions, wind and hills, from FTP, bike and weather.
+- [pacebrief//run](https://pacebrief.com/run/): pacing plans and finish times for trail and road races: terrain, climbs, wind and fuelling, from recent performances. Trail plans are still experimental.
+- [About Pacebrief](https://pacebrief.com/): how it works and what each planner does.

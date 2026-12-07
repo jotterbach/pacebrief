@@ -1,0 +1,1 @@
+import{computeBikePlan as _0xe81037}from'./page-plan.mjs';import{handlePlanMessage as _0x77c387}from'../shared/plan-protocol.mjs';self['onmessage']=_0x214838=>self['postMessage'](_0x77c387(_0x214838['data'],_0xe81037));

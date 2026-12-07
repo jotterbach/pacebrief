@@ -1,0 +1,1 @@
+import{computeRunPlan as _0x5cb631}from'./page-plan.mjs';import{handlePlanMessage as _0x501828}from'../shared/plan-protocol.mjs';self['onmessage']=_0x355cc8=>self['postMessage'](_0x501828(_0x355cc8['data'],_0x5cb631));
